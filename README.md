@@ -1,75 +1,12 @@
-# Nuxt Minimal Starter
+﻿# Sistema de Transbordos y Rutas - STC Metro CDMX
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Aplicacion web en Nuxt, Vue.js y TypeScript para consultar rutas, transbordos, horas estimadas de llegada e itinerarios operativos del STC Metro (Dia normal, Feriado / fin de semana y Afectacion) con logotipo en el encabezado.
 
-## Setup
+## Lenguajes
+- TypeScript, Vue.js, Nuxt, HTML5, CSS3 y JavaScript (Node.js / npm).
 
-Make sure to install dependencies:
-
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Partes y codigo
+- app/app.vue: vista principal, encabezado con logotipo y resultados de rutas.
+- app/ y motorRutasStc.ts: calculo de rutas, transbordos y ajuste por escenario operativo.
+- public/images/logo-stc.png: logotipo institucional en el encabezado.
+- nuxt.config.ts, tsconfig.json, package.json y .gitignore: configuracion, dependencias y exclusiones de Git.
